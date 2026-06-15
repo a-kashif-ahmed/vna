@@ -9,10 +9,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Left Section */}
           <div className="space-y-8 lg:col-span-4">
-            <Image src="/logo-light.png" alt="Event Logo" width={200} height={80} className="h-16 w-auto" />
+            <Image src="https://futureproptechsummit.com/_next/static/media/logo-light.d591b905.png" alt="Event Logo" width={200} height={80} className="h-16 w-auto" />
             <div className="space-y-2">
               <p className="text-xs tracking-wide uppercase opacity-60">Organized By</p>
-              <Image src="/maxpoLogo.png" alt="Co-located logo" width={150} height={35} className="h-8 w-auto" />
+              <Image src="https://futureproptechsummit.com/_next/static/media/maxpoLogo.f004269b.png" alt="Co-located logo" width={150} height={35} className="h-8 w-auto" />
             </div>
             
             {/* <div className="flex gap-3">

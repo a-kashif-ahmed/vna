@@ -1,3 +1,5 @@
+import pr from '../../why-proptech.82040828.png'
+
 export default function WhySummit() {
   const exploreItems = [
     { title: "The future of real estate technology and Proptech Innovation", color: "bg-blue-600" },
@@ -11,9 +13,9 @@ export default function WhySummit() {
     <section className="relative w-full my-8 bg-gradient-to-t from-[#061a4d] via-[#0a2c7d] to-primary">
       <div className="grid grid-cols-1 lg:grid-cols-2 items-center">
         <div className="relative flex justify-start -translate-y-24 -mb-24">
-          <div className="w-[620px] h-[620px] bg-gradient-to-br from-blue-800 to-blue-600 rounded-2xl flex items-center justify-center">
-            <span className="text-white text-2xl font-bold">Future Proptech Summit</span>
-          </div>
+          
+            <img alt="Future Proptech" width="620" height="620" decoding="async" data-nimg="1" className="object-cover  " src={"https://futureproptechsummit.com/_next/static/media/why-proptech.82040828.png"}/>
+          
         </div>
         
         <div className="text-white text-left px-4 md:px-6 flex flex-col items-start justify-center py-12 gap-6">

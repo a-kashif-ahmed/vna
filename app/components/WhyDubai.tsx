@@ -8,7 +8,7 @@ export default function WhyDubai() {
       <div className="grid grid-cols-1 overflow-hidden md:grid-cols-2">
         <div className="relative h-64 md:h-auto">
           <Image 
-            src="/why-dubai-banner.webp" 
+            src="https://futureproptechsummit.com/_next/static/media/why-dubai-banner.34f48f2f.webp" 
             alt="Dubai Skyline" 
             fill 
             className="object-cover"

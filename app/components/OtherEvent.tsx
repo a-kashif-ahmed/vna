@@ -19,7 +19,7 @@ export default function OtherEvent() {
           
           <Link href="/other-event" className="group relative w-full max-w-sm sm:max-w-xl lg:w-1/2 cursor-pointer aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl">
             <Image 
-              src="/Miami.jpg" 
+              src="https://futureproptechsummit.com/_next/static/media/Miami.dd06067b.jpg" 
               alt="Flagship Event" 
               fill 
               className="object-cover transition-transform duration-300 group-hover:scale-105"
